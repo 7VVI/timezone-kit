@@ -8,7 +8,6 @@ import org.springframework.boot.autoconfigure.condition.ConditionalOnWebApplicat
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.boot.web.servlet.FilterRegistrationBean;
 import org.springframework.context.annotation.Bean;
-import org.springframework.context.annotation.Import;
 import org.springframework.core.Ordered;
 
 import jakarta.servlet.DispatcherType;
@@ -23,7 +22,6 @@ import java.util.TimeZone;
 @ConditionalOnClass(Filter.class)
 @ConditionalOnWebApplication(type = ConditionalOnWebApplication.Type.SERVLET)
 @EnableConfigurationProperties(TimeZoneProperties.class)
-@Import(JacksonTimeZoneConfig.class)
 public class TimeZoneAutoConfiguration {
 
     /**

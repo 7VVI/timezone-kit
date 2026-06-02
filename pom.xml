@@ -95,4 +95,17 @@
             </plugin>
         </plugins>
     </build>
+
+    <distributionManagement>
+        <repository>
+            <id>releases</id>
+            <name>Release repository</name>
+            <url>http://192.168.200.12:8082/repository/zhdgps-maven-releases/</url>
+        </repository>
+        <snapshotRepository>
+            <id>snapshots</id>
+            <name>Snapshots repository</name>
+            <url>http://192.168.200.12:8082/repository/zhdgps-maven-snapshots/</url>
+        </snapshotRepository>
+    </distributionManagement>
 </project>
